@@ -32,25 +32,21 @@ I'm currently exploring **Machine Learning, Big Data, Computer Vision, Robotics,
 
 `NumPy` `Pandas` `Scikit-learn` `PySpark` `Apache Spark`
 
-**Visualization**
+**Visualization & Development**
 
-`Matplotlib` `Plotly` `Jupyter`
+`Matplotlib` `Jupyter` `Google Colab`
 
-**Computer Vision**
+**Backend & Applications**
 
-`OpenCV`
-
-**Robotics**
-
-`Arduino` `Raspberry Pi` `ROS 2`
-
-**AI Systems**
-
-`RAG` `LLMs` `Vector Databases` `FastAPI`
+`FastAPI` `Streamlit`
 
 **Tools**
 
-`Git` `GitHub` `Google Colab` `Docker`
+`Git` `GitHub`
+
+**Currently learning**
+
+`TensorFlow` `Deep Learning`
 
 ---
 
@@ -60,99 +56,91 @@ I'm currently exploring **Machine Learning, Big Data, Computer Vision, Robotics,
 
 Finding a better time to travel, not just a route.
 
-A project that explores how route information, weather, and travel timing can be combined to help people choose a better time for a journey.
+A journey-planning prototype that explores how route information, weather, and travel timing can be combined to help people choose a more suitable departure window.
 
-FastAPI backend
-
-Route and weather information
-
-Time-window comparison
-
-A scoring system for comparing travel conditions
+- FastAPI backend
+- Weather and route API integration
+- Time-window comparison
+- Rule-based scoring to rank travel conditions
+- Explainable recommendations
 
 I'm interested in taking this further and making the recommendations more useful in real-world situations.
 
-Python FastAPI APIs Decision Logic
+Python · FastAPI · APIs · Decision Logic
 
 ## 📊 Scalable Sentiment Analysis
 
-1.6 million tweets · PySpark · Random Forest
+**1.6 million tweets · PySpark · Random Forest**
 
 A sentiment analysis project built using the Sentiment140 dataset. I used Spark to process the data, TF-IDF to represent the text, and Random Forest for classification.
 
-Text preprocessing with PySpark
-
-TF-IDF feature extraction
-
-Random Forest classification
-
-Interactive sentiment prediction
-
-Test accuracy of 66.52%
+- Text preprocessing with PySpark
+- TF-IDF feature extraction
+- Random Forest classification
+- Evaluation using classification metrics
+- Interactive sentiment prediction
 
 This project helped me understand how a machine learning workflow changes when working with a much larger dataset.
 
-Big Data NLP Apache Spark Machine Learning
+Big Data · NLP · Apache Spark · Machine Learning
 
 ## 🛡️ FraudShield AI
 
-Credit Card Fraud Detection
+**Credit Card Fraud Detection**
 
 A machine learning project exploring fraud detection on a highly imbalanced dataset.
 
 I experimented with Random Forest, SMOTE, model evaluation, confusion matrices, ROC-AUC, and feature importance.
 
-One thing I found interesting was how changing the handling of class imbalance affected the model's results.
+One thing I found interesting was how changing the handling of class imbalance affected the model's results. I'm currently reviewing the preprocessing pipeline and rerunning the evaluation to address data leakage before treating the metrics as final.
 
-Python Scikit-learn SMOTE Classification
+Python · Scikit-learn · SMOTE · Classification
 
 ## 🦾 DOF Explorer
 
-A robot arm you can actually play around with.
+**Exploring robot movement, one joint at a time.**
 
-An interactive 3-DOF robot arm simulator where joint angles can be changed to see how the arm moves and how its end-effector position changes.
+A robotics learning project focused on visualizing a 3-DOF robot arm and exploring how joint configurations affect its movement.
 
-Built while exploring robot kinematics and visualization.
+Built while learning robotics fundamentals, degrees of freedom, and kinematics.
 
-Python NumPy Matplotlib Robotics
+Python · NumPy · Matplotlib · Robotics
+
 ---
 
 ## 🔬 Other Experiments
 
 | Project | Focus |
 |---|---|
-| **FuzzyNote AI** | Fuzzy search & information retrieval |
+| **NoteForge Search** | Fuzzy search & information retrieval |
 | **Netflix Insight Engine** | Exploratory data analysis |
 | **MarketMind** | Customer segmentation with K-Means |
 | **SpamShield NLP** | Text classification |
-| **EduAssist** | Rule-based educational chatbot |
+| **EduAssist Chatbot** | Educational chatbot |
 | **AlgoVision Lab** | Sorting algorithm visualization |
 
 ---
 
-## 🦾 Beyond the Notebook
+## 🧬 Currently Working On
 
-I'm also exploring AI through hardware and robotics.
+### Genetic Variant Pathogenicity Prediction
 
-### ESP32 Robot Car
-- Ultrasonic sensing
-- Path planning
-- MediaPipe hand gestures
-- Python ↔ ESP32 communication
+An ongoing group mini-project exploring transfer learning for predicting the pathogenicity of genetic variants in cancer predisposition genes, with a focus on hereditary breast cancer.
 
-These projects are helping me understand how AI moves from code and datasets into physical systems.
+The project brings together ideas from deep learning, bioinformatics, and healthcare. We're exploring how computational models can help distinguish potentially pathogenic variants from benign ones.
 
 ---
 
-## 🌊  Currently going deeper into:
+## 🌊 Currently Going Deeper Into
 
-Machine Learning
-Big Data
-Computer Vision
-Robotics
-RAG & LLM Applications
-AI Agents
-Autonomous Systems
+- Machine Learning
+- Big Data
+- Computer Vision
+- Robotics
+- Deep Learning with TensorFlow
+- RAG & LLM Applications
+- AI Agents
+- Autonomous Systems
 
 ---
 
@@ -163,7 +151,6 @@ Autonomous Systems
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MithravindaU&layout=compact&hide_border=true&theme=transparent&custom_colors=3776AB,E34F26,F37626,F89820,F7DF1E,563D7C" height="165" />
 </div>
 
-
 ---
 
 ## 🤝 Connect With Me
@@ -172,7 +159,6 @@ GitHub: https://github.com/MithravindaU
 
 LinkedIn: https://www.linkedin.com/in/mithra-vinda-u-/
 
-portfolio: https://mithravindau.github.io/mithravindau/
+Portfolio: https://mithravindau.github.io/mithravindau/
 
 ---
-
